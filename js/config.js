@@ -31,6 +31,12 @@ const CREDITS_SPOT = [
 
 window.WORKS = {
   // Short film
+  'media/film/the_puddle.mp4': {
+    title: 'The Puddle', category: 'Short film', duration: '0:49',
+    text: 'An old woman in a yellow raincoat jumps into a puddle, and with every jump she is younger.',
+    award: 'Best Creativity — Zopia × Vidu 2nd Creation Challenge',
+    tools: ['Vidu Q4', 'Zopia', 'GPT Image', 'HyperFrames'], credits: CREDITS_FILM
+  },
   'media/film/the_letter.mp4': {
     title: 'The Letter', category: 'Short film', duration: '1:37',
     text: 'Constantinople, 1453. Anna Notaras receives a sealed letter, and with it the news she feared.',

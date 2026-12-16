@@ -3,6 +3,10 @@ window.SITE = {
   nome: 'Giovanni Lonato',  // 11 nov 2026: sito col nome vero (prima solo «GL»)
   ruolo: 'AI Filmmaker',
   sottotitolo: 'Cortometraggi, documentari e spot creati con l’intelligenza artificiale',
+  premio2: {
+    titolo: 'Best Creativity — Zopia × Vidu 2nd Creation Challenge',
+    dettaglio: ''
+  },
   premio: {
     titolo: '3rd place — MotionMux Wan 3.0 Hackathon',
     dettaglio: ''  // il numero dei partecipanti non si scrive

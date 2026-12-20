@@ -17,16 +17,13 @@ window.SITE = {
 // Testi approvati uno per uno il 25 ott. La chiave è il file del video intero (data-full).
 // Crediti come nei titoli di coda: solo i ruoli veri; il primo nome va in oro. Le tecniche non hanno crediti.
 const CREDITS_FILM = [
-  ['Directed by', 'Giovanni Lonato'],
-  ['Written by', 'Giovanni Lonato & Claude'],
-  ['Prompts & AI direction', 'Claude (Anthropic) & Giovanni Lonato'],
-  ['Edit & sound', 'Claude (Anthropic) — supervised by Giovanni Lonato']
+  ['Direction, writing & AI production', 'Giovanni Lonato'],
+  ['Edit & sound design', 'Giovanni Lonato']
 ];
-const CREDITS_DOC = [...CREDITS_FILM, ['Narration', 'George — ElevenLabs (AI voice)']];
+const CREDITS_DOC = [...CREDITS_FILM, ['Narration', 'ElevenLabs (AI voice)']];
 const CREDITS_SPOT = [
-  ['Directed by', 'Giovanni Lonato'],
-  ['Storyboard & prompts', 'Claude (Anthropic) & Giovanni Lonato'],
-  ['Edit', 'Giovanni Lonato']
+  ['Direction, storyboard & AI production', 'Giovanni Lonato'],
+  ['Edit & sound', 'Giovanni Lonato']
 ];
 
 window.WORKS = {

@@ -93,6 +93,11 @@ window.WORKS = {
     tools: ['Gemini Omni Flash', 'GPT Image'], credits: CREDITS_SPOT
   },
   // Tecniche (senza crediti)
+  'media/tecniche/ultimo_treno.mp4': {
+    title: 'The Last Train', category: 'Technique', duration: '0:17',
+    text: 'One continuous shot. The train, the viaduct and the camera move are built in Blender; AI turns them into film.',
+    tools: ['Blender', 'Nano Banana', 'Adobe Firefly', 'HyperFrames']
+  },
   'media/tecniche/partitura.mp4': {
     title: 'Image → Video', category: 'Technique', duration: '0:27',
     text: '4 reference photos and a 1,434-word prompt: each block directs its own second of video. From The Letter.',
